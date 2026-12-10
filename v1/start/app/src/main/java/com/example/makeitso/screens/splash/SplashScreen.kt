@@ -36,7 +36,7 @@ import com.example.makeitso.common.ext.basicButton
 import com.example.makeitso.theme.MakeItSoTheme
 import kotlinx.coroutines.delay
 
-private const val SPLASH_TIMEOUT = 1000L
+private const val SPLASH_TIMEOUT = 100L
 
 @Composable
 fun SplashScreen(
